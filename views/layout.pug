@@ -1,0 +1,38 @@
+doctype html
+html(lang="en")
+  head
+    //- Basic Metadata
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    meta(http-equiv="X-UA-Compatible", content="ie=edge")
+    
+    //- SEO Essentials
+    title= title
+    meta(name="description", content="A brief, punchy description of your website for search engine results.")
+    meta(name="author", content="Your Name or Brand")
+    meta(name="robots", content="index, follow")
+
+    //- Social Media (Open Graph)
+    meta(property="og:type", content="website")
+    meta(property="og:url", content="https://www.yourdomain.com/")
+    meta(property="og:title", content="Your Page Title")
+    meta(property="og:description", content="The description that appears when you share this link.")
+    meta(property="og:image", content="https://www.yourdomain.com/path-to-image.jpg")
+
+    //- Twitter Cards
+    meta(name="twitter:card", content="summary_large_image")
+    meta(name="twitter:title", content="Your Page Title")
+    meta(name="twitter:description", content="The description for Twitter shares.")
+    meta(name="twitter:image", content="https://www.yourdomain.com/path-to-image.jpg")
+
+    //- Favicon
+    //- link(rel="icon", href="favicon.ico", type="image/x-icon")
+    //- link(rel="apple-touch-icon", href="apple-touch-icon.png")
+
+    //- Stylesheets
+    link(rel='stylesheet', href='/stylesheets/style.css')
+
+  body
+    block content
+    //- Scripts
+    script(src="/javascripts/main.js")
